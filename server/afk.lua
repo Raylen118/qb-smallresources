@@ -1,5 +1,7 @@
+
+
 RegisterNetEvent('KickForAFK', function()
-    DropPlayer(source, Lang:t('afk.kick_message'))
+	DropPlayer(source, Lang:t("afk.kick_message"))
 end)
 
 QBCore.Functions.CreateCallback('qb-afkkick:server:GetPermissions', function(source, cb)
